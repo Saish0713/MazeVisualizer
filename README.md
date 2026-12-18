@@ -28,8 +28,7 @@ Use a rectangular grid with a `FLOOR 0` header and one digit per cell. Use `0` f
 
 If you edit the maze, disable BFSRenderer or replace the recorded traversal to match. The solver recomputes the agent's route on Play. The exploration file stays fixed.
 
-## Scope and authorship
+## Scope
 
-Saish Atwadkar wrote the BFS implementation from scratch for Project-Based Learning 1 at Manipal University Jaipur. The Unity scene integration, loader and animation code were developed with AI assistance.
 
 This version targets a single floor in the Unity Editor. The loader counts rows across floors, so multi-floor inputs are unsupported. Large maps also incur the cost of a separate Unity object per cell. A useful next step would be to drive playback directly from the solver's queue.
